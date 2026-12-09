@@ -62,7 +62,7 @@
         },
         dash: {
             sources: {
-                src: 'https://demo.unified-streaming.com/video/tears-of-steel/tears-of-steel-multiple-subtitles.ism/.mpd',
+                src: 'https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel-multiple-subtitles.ism/.mpd',
                 type: 'application/dash+xml'
             }
         },
@@ -84,7 +84,7 @@
         }
     };
 
-    player.source = showCase['hls']; // 'hls' | 'hlsDrm'
+    player.source = showCase['hls']; // 'hls' | 'dash' | 'hlsDrm'
 
     player.preload = 'auto';
 
