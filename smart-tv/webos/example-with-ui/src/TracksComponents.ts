@@ -117,8 +117,8 @@ export class TracksContext extends BaseComponent {
             const nextItem = selectNextItem(this.activeComponent, this.components);
             if (nextItem) {
                 this.setActiveComponent(nextItem);
-                return true;
             }
+            return true;
         }
 
         return false;
