@@ -10,7 +10,7 @@
     "postinstall": "npm run copy:theoplayer",
     "copy:theoplayer": "node scripts/copy-theoplayer.mjs",
     "build": "lng build",
-    "serve": "http-server build -a localhost -p 8080 -c-1 -o",
+    "serve": "http-server build -a localhost -p 8081 -c-1 -o",
     "watch": "lng watch",
     "lint": "eslint ."
   },

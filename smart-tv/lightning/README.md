@@ -24,7 +24,7 @@ The sample uses Lightning SDK 5 and Lightning CLI 2. The CLI is a dev dependency
    ```sh
    npm run serve
    ```
-   This serves the app at http://localhost:8080. Press Enter (OK on a remote) to start playback.
+   This serves the app at http://localhost:8081. Press Enter (OK on a remote) to start playback.
 
 To rebuild the app whenever you change a file in `src/` or `static/`, run `npm run watch` in a second terminal while `npm run serve` is running.
 
