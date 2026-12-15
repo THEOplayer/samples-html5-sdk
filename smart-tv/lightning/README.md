@@ -1,6 +1,6 @@
 # OptiView Player sample for Lightning
 
-This sample shows how to use OptiView Player in a [Lightning](https://lightningjs.io/) app. Lightning is an open-source JavaScript platform for (TV) apps that renders with WebGL or Canvas2D. The app shows a list of sources from [`static/sources.json`](static/sources.json) and plays the selected one with play and pause controls.
+This sample shows how to use OptiView Player in a [Lightning](https://lightningjs.io/) app. Lightning is an open-source JavaScript platform for (TV) apps that renders with WebGL or Canvas2D. The app shows a list of sources from [`src/sources.json`](src/sources.json) and plays the selected one with play and pause controls.
 
 This sample is a separate npm project, so the root `npm start` of this repository does not build or serve it.
 

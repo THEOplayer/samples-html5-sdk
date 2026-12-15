@@ -1,7 +1,7 @@
 /* eslint-disable no-undef */
 import { Lightning, Router } from '@lightningjs/sdk';
 import VerticalList from '../components/VerticalList';
-import SOURCES from '../../static/sources.json';
+import SOURCES from '../sources.json';
 
 export default class SourceList extends Lightning.Component {
     static _template() {

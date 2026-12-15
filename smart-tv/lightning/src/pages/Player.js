@@ -1,7 +1,7 @@
 import { Lightning, Log, Router } from '@lightningjs/sdk';
 import THEOplayerPlugin from '../utils/THEOplayer';
 import PlayerUI from '../components/PlayerUI';
-import SOURCES from '../../static/sources.json';
+import SOURCES from '../sources.json';
 
 export default class Player extends Lightning.Component {
     static _template() {
