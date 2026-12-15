@@ -137,6 +137,7 @@ const theoplayerWowza = {
 
       sources.forEach((source, i) => {
         const currentSrc = getSrc(source);
+        if (!currentSrc.trim()) return;
         const separator = currentSrc.includes("?") ? "&" : "?";
         const testSrc = currentSrc + separator + "rn=" + Math.round(Math.random() * 1000000000000);
         const xhttp = new XMLHttpRequest();
