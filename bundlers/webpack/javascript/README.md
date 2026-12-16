@@ -15,8 +15,10 @@ This sample shows how to bundle the OptiView Player Web SDK from the [`theoplaye
 2. Set your license string in `LICENSE` in [`bundlers/util/constants.js`](../../util/constants.js). An empty license only allows playback on _localhost_.
 3. Build and serve the sample:
 * `npm run build` creates a production build in `dist/` (`npm run build-dev` for a development build).
-* `npm run serve` starts the webpack dev server on http://localhost:8080. It builds the sample in memory and rebuilds it when you change a file.
-* `npm run preview` serves the production build in `dist/` on http://localhost:8080.
+* `npm run serve` starts the webpack dev server. It builds the sample in memory and rebuilds it when you change a file.
+* `npm run preview` serves the production build in `dist/`.
+
+Open the localhost URL printed in the terminal; the port changes if the catalog is already running on 8080.
 
 ## How it works
 * `src/index.html` contains the `<theoplayer-default-ui>` element. The entry module imports [OptiView Web UI](https://www.npmjs.com/package/@theoplayer/web-ui) to register it, then sets its configuration and source.
