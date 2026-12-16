@@ -18,14 +18,14 @@ Browsers only allow service workers on `https://` pages and on `localhost`. To i
 
 ## About the player implementation
 
-* The page loads `THEOplayer.js` and `ui.css` from `../../node_modules/theoplayer/`, and [`js/main.js`](js/main.js) sets `libraryLocation` to the same folder.
+* [`index.html`](index.html) declares a `<theoplayer-default-ui>` with `configuration` and `source` attributes. The page loads `THEOplayer.chromeless.js` from `../../node_modules/theoplayer/` and `THEOplayerUI.js` from `../../node_modules/@theoplayer/web-ui/dist/`. [`js/main.js`](js/main.js) registers the service worker.
 * [`sw.js`](sw.js) caches the app files and the player files on install, and serves them from the cache when they are available. The video stream itself is not cached, so playback still needs a network connection.
 * If you change the player files or the app, change `cacheName` in `sw.js` so the browser installs the new service worker.
 * The service worker only controls pages in its own folder, but it can cache files from other folders on the same origin, such as `node_modules`.
 
 ## License
 
-The license in [`js/main.js`](js/main.js) only allows playback on `localhost`. To play on other domains, get a license on [THEOportal](https://portal.theoplayer.com).
+The license in the `configuration` attribute in [`index.html`](index.html) only allows playback on `localhost`. To play on other domains, get a license on [THEOportal](https://portal.theoplayer.com).
 
 ## Resources
 
