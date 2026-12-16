@@ -1,0 +1,31 @@
+{
+  "name": "optiview-solid-sample",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "copy:theoplayer": "node scripts/copy-theoplayer.mjs",
+    "predev": "npm run copy:theoplayer",
+    "dev": "vite",
+    "prebuild": "npm run copy:theoplayer",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "theoplayer": "^11",
+    "@theoplayer/web-ui": "^2",
+    "solid-js": "^2.0.5",
+    "@solidjs/web": "^2.0.5"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "fsevents": false
+  }
+}
