@@ -22,6 +22,9 @@
     "process": "^0.11.10"
   },
   "overrides": {
+    "@mischnic/json-sourcemap": {
+      "@lezer/lr": "1.4.13"
+    },
     "html-encoding-sniffer": "^7"
   },
   "allowScripts": {
