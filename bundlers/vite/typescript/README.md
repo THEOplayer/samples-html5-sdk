@@ -11,7 +11,7 @@ This sample shows how to bundle the OptiView Player Web SDK from the [`theoplaye
    ```sh
    npm install
    ```
-   This installs the latest OptiView Player 11.x release, because `package.json` depends on `theoplayer` `^11`.
+   This installs the latest OptiView Player 11.x release, and the latest Web UI 2.x release, because `package.json` depends on `theoplayer` `^11` and `@theoplayer/web-ui` `^2`.
 2. Set your license string in `LICENSE` in [`bundlers/util/constants.js`](../../util/constants.js). An empty license only allows playback on _localhost_.
 3. Build and serve the sample:
 * `npm run dev` starts the Vite dev server on http://localhost:5173.
@@ -19,7 +19,7 @@ This sample shows how to bundle the OptiView Player Web SDK from the [`theoplaye
 * `npm run preview` serves the production build on http://localhost:4173.
 
 ## How it works
-* `src/` creates a `Player`, with `libraryLocation` set to `vendor/theoplayer/`, and sets a source.
+* `index.html` contains the `<theoplayer-default-ui>` element. The entry module imports [OptiView Web UI](https://www.npmjs.com/package/@theoplayer/web-ui) to register it, then sets its configuration and source.
 * `vite-plugin-static-copy` copies the player files from `node_modules/theoplayer` to `dist/vendor/theoplayer/`. The player loads its workers and other files from there at runtime.
 * See `vite.config.ts` for the Vite configuration.
 
